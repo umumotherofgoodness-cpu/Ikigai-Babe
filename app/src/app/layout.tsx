@@ -20,7 +20,7 @@ const questrial = Questrial({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tich-labs.github.io"),
+  metadataBase: new URL("https://umumotherofgoodness-cpu.github.io"),
   title: {
     default: "Umulkheiri Jalo | Ikigai Alignment Coach",
     template: "%s | Umulkheiri Jalo",

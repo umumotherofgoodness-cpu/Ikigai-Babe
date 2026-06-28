@@ -1,4 +1,4 @@
-const BASE_PATH = "/umulkheiri";
+const BASE_PATH = "/Ikigai-Babe";
 
 export function img(path: string): string {
   if (!path) return path;
